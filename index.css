@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Poppins", system-ui, sans-serif;
+  --color-primary: #1a3c5e;
+  --color-primary-dark: #122b44;
+  --color-accent: #00a99d;
+  --color-accent-dark: #00877e;
+}
+
+/* Base custom classes */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Animations */
+@keyframes pulse-gentle {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 4px 6px -1px rgba(0, 169, 157, 0.4), 0 2px 4px -1px rgba(0, 169, 157, 0.2);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 10px 15px -3px rgba(0, 169, 157, 0.6), 0 4px 6px -2px rgba(0, 169, 157, 0.3);
+  }
+}
+
+.animate-pulse-whatsapp {
+  animation: pulse-gentle 2s infinite ease-in-out;
+}

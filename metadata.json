@@ -1,0 +1,6 @@
+{
+  "name": "City Care Hospital",
+  "description": "A multispecialty clinic booking portal supporting 20 departments, on-duty specialist catalogs, local schedule rosters, and instant slip generator tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
